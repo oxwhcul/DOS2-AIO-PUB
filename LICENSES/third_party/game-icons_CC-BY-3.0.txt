@@ -1,0 +1,7 @@
+Icons from game-icons.net (https://game-icons.net/) used, unmodified or as credited by the mod authors, in:
+- LeaderLib (1499447796): icon from game-icons.net
+- Bartering Tweaks (1499450313): "Coins" icon by Delapouite (https://delapouite.com/)
+- Party Size Evolved (1503849808): "Circle claws" icon by Lorc
+- Party AI Control (2972918315): icon from game-icons.net
+game-icons.net icons are licensed under Creative Commons Attribution 3.0 Unported (CC BY 3.0):
+https://creativecommons.org/licenses/by/3.0/  (full legal code: https://creativecommons.org/licenses/by/3.0/legalcode)

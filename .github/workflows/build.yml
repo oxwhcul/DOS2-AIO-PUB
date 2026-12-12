@@ -1,0 +1,65 @@
+name: build-packs-pub
+
+# Rebuilds the PUBLIC packs from scratch (pinned, hash-checked downloads -> assemble -> verify licences/pins) and publishes
+# them as assets of the rolling release "build-latest" of this public repo (only the latest build is kept).
+# Only MIT-licensed content belongs here (manifest/workshop.json license entries are enforced by tools/verify_pub.py).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['**/*.md']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-packs-pub-${{ github.ref }}
+  cancel-in-progress: false   # a publish in progress must not be interrupted
+
+env:
+  TZ: Australia/Melbourne
+  DOS2_BASE: ${{ github.workspace }}/_dos2
+  DOS2_PAK: ${{ github.workspace }}/_dos2/bin/pak
+  DOS2_CACHE: ${{ github.workspace }}/_dos2/cache
+  DOTNET_NOLOGO: 'true'
+  DOTNET_CLI_TELEMETRY_OPTOUT: 'true'
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write   # needed to create/delete the rolling release and its tag
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Work dir + pinned tools (SHA-256 verified)
+        run: |
+          bash tools/setup_workdir.sh "$DOS2_BASE"
+          python3 tools/fetch_tools.py "$DOS2_CACHE"
+
+      - name: Build pak tool (LSLib v1.20.4)
+        run: bash tools/build_pakx.sh "$DOS2_BASE" "$DOS2_CACHE"
+
+      - name: SteamCMD deps (32-bit libs)
+        run: sudo apt-get install -y --no-install-recommends lib32gcc-s1 lib32stdc++6
+
+      - name: Download Workshop items + verify pinned hashes
+        run: python3 tools/fetch_workshop.py "$DOS2_CACHE/steamcmd" "$DOS2_BASE/dl" "$DOS2_BASE/raw"
+
+      - name: Assemble + verify (pins, licences, load order)
+        run: bash tools/build_all.sh
+
+      - name: Zip the packs for the release
+        run: bash tools/package_release.sh
+
+      - name: Publish rolling release build-latest (replaces the previous build)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/publish_release.sh

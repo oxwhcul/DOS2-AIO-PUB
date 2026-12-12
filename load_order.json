@@ -1,0 +1,375 @@
+{
+ "note": "Combined load order for both repos (DOS2-AIO-PUB public + DOS2-AIO private). Identical copy in both repos; tools/load_order.py renders the README table and modsettings_snippet.xml from it, and each build checks its own packs against it.",
+ "order": [
+  {
+   "pos": 1,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_Dependencies",
+   "name": "LeaderLib - Definitive Edition",
+   "folder": "LeaderLib_543d653f-446c-43d8-8916-54670ce24dd9",
+   "uuid": "7e737d2f-31d2-4751-963f-be6ccc59cd0c",
+   "version": "387907601",
+   "workshop": "1499447796"
+  },
+  {
+   "pos": 2,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_OdinCore",
+   "name": "OdinCore - Mod Services",
+   "folder": "OdinCore_4bcb0f56-d4dd-4241-9285-0f5710913edb",
+   "uuid": "4bcb0f56-d4dd-4241-9285-0f5710913edb",
+   "version": "335544320",
+   "workshop": "1512583281"
+  },
+  {
+   "pos": 3,
+   "repo": "DOS2-AIO",
+   "pack": "Odinblade_Classes",
+   "name": "Odinblade Classes (Personal Pack)",
+   "folder": "Odinblade_Classes_c0c0659d-22f9-5766-9b30-70973175cae5",
+   "uuid": "c0c0659d-22f9-5766-9b30-70973175cae5",
+   "version": "268435456",
+   "workshop": null
+  },
+  {
+   "pos": 4,
+   "repo": "DOS2-AIO",
+   "pack": "Helaene_Classes",
+   "name": "Helaene Classes (Personal Pack)",
+   "folder": "Helaene_Classes_a07c9e5b-f635-5928-9310-ac85ab1a5f78",
+   "uuid": "a07c9e5b-f635-5928-9310-ac85ab1a5f78",
+   "version": "268435456",
+   "workshop": null
+  },
+  {
+   "pos": 5,
+   "repo": "DOS2-AIO",
+   "pack": "Heaphaistos_Classes",
+   "name": "Heaphaistos Classes (Personal Pack)",
+   "folder": "Heaphaistos_Classes_bd625c56-f95b-5d51-87f6-9967ff78b3d2",
+   "uuid": "bd625c56-f95b-5d51-87f6-9967ff78b3d2",
+   "version": "268435456",
+   "workshop": null
+  },
+  {
+   "pos": 6,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Shared Resources",
+   "folder": "Cleric_Shared_Resources_9e7cd16c-2c43-474f-aecc-04e82ada3a12",
+   "uuid": "9e7cd16c-2c43-474f-aecc-04e82ada3a12",
+   "version": "268435480",
+   "workshop": "2836619883"
+  },
+  {
+   "pos": 7,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - The Assassin",
+   "folder": "Cleric_Assassin_4e0569e4-8881-4f9c-be1c-748796a0ce99",
+   "uuid": "4e0569e4-8881-4f9c-be1c-748796a0ce99",
+   "version": "285212677",
+   "workshop": "2817415265"
+  },
+  {
+   "pos": 8,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Deadeye",
+   "folder": "Deadeye_TheScoundrelArcher_13672a03-8690-45c5-b3d1-50cfcd48b401",
+   "uuid": "13672a03-8690-45c5-b3d1-50cfcd48b401",
+   "version": "302186503",
+   "workshop": "2773380215"
+  },
+  {
+   "pos": 9,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - The Guardian (LL Version)",
+   "folder": "Cleric_GuardianUpdate_3d1b62ed-de4c-4c8f-a585-55fc901c9922",
+   "uuid": "3d1b62ed-de4c-4c8f-a585-55fc901c9922",
+   "version": "268500994",
+   "workshop": "2901169573"
+  },
+  {
+   "pos": 10,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Elementalist Magic Expansion (LeaderLib Edition)",
+   "folder": "Cleric_CatalystHammer_a89e638d-e2ba-4955-8547-9797a0fee06c",
+   "uuid": "a89e638d-e2ba-4955-8547-9797a0fee06c",
+   "version": "268435464",
+   "workshop": "2892085233"
+  },
+  {
+   "pos": 11,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Bladeweaver",
+   "folder": "Cleric_Bladeweaver_29ea3310-27c6-41d9-897b-8d4776c4322d",
+   "uuid": "29ea3310-27c6-41d9-897b-8d4776c4322d",
+   "version": "268435464",
+   "workshop": "2861355527"
+  },
+  {
+   "pos": 12,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Arcane Archer",
+   "folder": "Cleric_Arcane_Archer_14c18545-17b3-49cb-b4da-1b2c9c87270a",
+   "uuid": "14c18545-17b3-49cb-b4da-1b2c9c87270a",
+   "version": "268435475",
+   "workshop": "2843646362"
+  },
+  {
+   "pos": 13,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Thaumaturge",
+   "folder": "Cleric_TotemMaster_afd853ef-4349-4570-b869-fb5fc0a429ba",
+   "uuid": "afd853ef-4349-4570-b869-fb5fc0a429ba",
+   "version": "268435462",
+   "workshop": "2849941026"
+  },
+  {
+   "pos": 14,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Warfare Expanded (LeaderLib Edition)",
+   "folder": "Cleric_WarfareExpanded_Update_58c551ed-fd2a-47d1-848c-11f8638b86ad",
+   "uuid": "58c551ed-fd2a-47d1-848c-11f8638b86ad",
+   "version": "268435460",
+   "workshop": "2951885839"
+  },
+  {
+   "pos": 15,
+   "repo": "DOS2-AIO",
+   "pack": "Cleric_Classes",
+   "name": "Cleric - Staff Skills",
+   "folder": "Staff_Skills_fc139fc3-0ec4-4333-a928-2b4804d90669",
+   "uuid": "fc139fc3-0ec4-4333-a928-2b4804d90669",
+   "version": "268435458",
+   "workshop": "2778651694"
+  },
+  {
+   "pos": 16,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Organized Containers - DE",
+   "folder": "OrganizedContainersDE_eb1dcaf0-5c53-47f8-a787-c4fca0f46fee",
+   "uuid": "eb1dcaf0-5c53-47f8-a787-c4fca0f46fee",
+   "version": "268435464",
+   "workshop": "1507020294"
+  },
+  {
+   "pos": 17,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "No More Dragging",
+   "folder": "NoMoreDragging_a5fe7582-e182-4139-aba5-8ab85dd7b705",
+   "uuid": "a5fe7582-e182-4139-aba5-8ab85dd7b705",
+   "version": "285343744",
+   "workshop": "2546859598"
+  },
+  {
+   "pos": 18,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Bartering Tweaks",
+   "folder": "BarteringTweaks_27db95b3-6850-48c5-baec-3a1f2df9a825",
+   "uuid": "27db95b3-6850-48c5-baec-3a1f2df9a825",
+   "version": "319094784",
+   "workshop": "1499450313"
+  },
+  {
+   "pos": 19,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Summoning Tweaks",
+   "folder": "SummoningTweaks_9fd43c0f-96de-4343-ba47-6f491aef2819",
+   "uuid": "9fd43c0f-96de-4343-ba47-6f491aef2819",
+   "version": "319029252",
+   "workshop": "1502424642"
+  },
+  {
+   "pos": 20,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Party Size Evolved",
+   "folder": "PartySizeEvolved_01888044-40fa-4250-8934-add840ac23b7",
+   "uuid": "01888044-40fa-4250-8934-add840ac23b7",
+   "version": "318898176",
+   "workshop": "1503849808"
+  },
+  {
+   "pos": 21,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Full Loot",
+   "folder": "FullLoot_d4ae0c69-d7c6-4068-af28-2613e50d7e5e",
+   "uuid": "d4ae0c69-d7c6-4068-af28-2613e50d7e5e",
+   "version": "285278208",
+   "workshop": "1542296201"
+  },
+  {
+   "pos": 22,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Party AI Control",
+   "folder": "PartyAIControl_47c9f413-b24e-451e-b40f-052ca037f890",
+   "uuid": "47c9f413-b24e-451e-b40f-052ca037f890",
+   "version": "268500992",
+   "workshop": "2972918315"
+  },
+  {
+   "pos": 23,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Reroll Vendor's Items",
+   "folder": "RerollVendor_746161db-e1ef-4dad-974f-ce87c43d0564",
+   "uuid": "746161db-e1ef-4dad-974f-ce87c43d0564",
+   "version": "604110852",
+   "workshop": "2989363624"
+  },
+  {
+   "pos": 24,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Automatic Item Leveling",
+   "folder": "AutomaticItemLevelling_4be47720-c27f-40d6-b162-3bb2fcf3ebff",
+   "uuid": "4be47720-c27f-40d6-b162-3bb2fcf3ebff",
+   "version": "486539264",
+   "workshop": "2007730475"
+  },
+  {
+   "pos": 25,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Auto Identify - Definitive Edition",
+   "folder": "AutoIdentify_e7768eed-e5ad-3415-e825-ca6fdef9844f",
+   "uuid": "e7768eed-e5ad-3415-e825-ca6fdef9844f",
+   "version": "352321536",
+   "workshop": "1506324575"
+  },
+  {
+   "pos": 26,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Faster Merchant Restock",
+   "folder": "Faster_Restock_1f85fe9d-4884-4cd5-84b4-d288b97e1bf6",
+   "uuid": "1f85fe9d-4884-4cd5-84b4-d288b97e1bf6",
+   "version": "268435456",
+   "workshop": "1964334115"
+  },
+  {
+   "pos": 27,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "LadyC - Waypoint Madness",
+   "folder": "LadyC_WaypointMadness_486564e4-dd76-4d20-9a7f-86a3142fd80e",
+   "uuid": "6dabb2a2-b337-c22b-7564-b1cd8fff6be7",
+   "version": "268435456",
+   "workshop": "1582706536"
+  },
+  {
+   "pos": 28,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "LadyC - Free Pet Pal [DE]",
+   "folder": "LadyC_FreePetPal_c0eeeddf-6be7-4b61-9a68-0b2c82d1887f",
+   "uuid": "c0eeeddf-6be7-4b61-9a68-0b2c82d1887f",
+   "version": "285278208",
+   "workshop": "1500380161"
+  },
+  {
+   "pos": 29,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Improved Bedroll",
+   "folder": "Improved_Bedroll_779f003f-e371-41a9-a239-a5fa32ab5cb6",
+   "uuid": "779f003f-e371-41a9-a239-a5fa32ab5cb6",
+   "version": "268500995",
+   "workshop": "2400971546"
+  },
+  {
+   "pos": 30,
+   "repo": "DOS2-AIO-PUB",
+   "pack": "AIO_QoL_LaughingLeader",
+   "name": "Lady Vengeance Storage Chest Fixer",
+   "folder": "PlayerChestFixer_947ff25c-956b-400b-88aa-379e0a72411d",
+   "uuid": "947ff25c-956b-400b-88aa-379e0a72411d",
+   "version": "268763137",
+   "workshop": "1966757974"
+  },
+  {
+   "pos": 31,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Portable Respec Mirror {Definitive}",
+   "folder": "PortableRespecMirror_Definitive_903ce42c-1f47-49d0-a59a-6c1abdb2de3b",
+   "uuid": "903ce42c-1f47-49d0-a59a-6c1abdb2de3b",
+   "version": "268435456",
+   "workshop": "1507272423"
+  },
+  {
+   "pos": 32,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Potions Give Empty Bottles - DE",
+   "folder": "PotionsGiveEmptyBottles_DE_0562d788-e157-42c2-a5a7-932bbb20609f",
+   "uuid": "0562d788-e157-42c2-a5a7-932bbb20609f",
+   "version": "268435457",
+   "workshop": "1507225995"
+  },
+  {
+   "pos": 33,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "LadyC - Skip Tutorial",
+   "folder": "LadyC_SkipTutorial_7a77f03d-7581-4892-a373-9e61cd9ac70a",
+   "uuid": "930ec657-c138-0ab4-e675-a2f7ac15ac20",
+   "version": "318832640",
+   "workshop": "1499527292"
+  },
+  {
+   "pos": 34,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Fast-Forward",
+   "folder": "_Fast-Forward_067822e5-db01-497b-aea0-7dd7c164d9b8",
+   "uuid": "067822e5-db01-497b-aea0-7dd7c164d9b8",
+   "version": "285212680",
+   "workshop": "3130897389"
+  },
+  {
+   "pos": 35,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "Food, Drinks, & Potions fix",
+   "folder": "BonusUniquesFoodFix_cdc0b63c-e9f1-4301-ae31-1b71f2cc57e0",
+   "uuid": "cdc0b63c-e9f1-4301-ae31-1b71f2cc57e0",
+   "version": "268435456",
+   "workshop": "2266831375"
+  },
+  {
+   "pos": 36,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "AIO QoL Data (Personal Pack)",
+   "folder": "AIO_QoL_Data_d1f00f60-10a5-5698-ac66-4a867f47ff40",
+   "uuid": "d1f00f60-10a5-5698-ac66-4a867f47ff40",
+   "version": "268435456",
+   "workshop": null
+  },
+  {
+   "pos": 37,
+   "repo": "DOS2-AIO",
+   "pack": "AIO_QoL",
+   "name": "AIO QoL - Odinblade x Organized Containers Compat",
+   "folder": "AIO_QoL_OdinCompat_7875aad8-1975-591d-a566-82fb00c5cc18",
+   "uuid": "7875aad8-1975-591d-a566-82fb00c5cc18",
+   "version": "268435456",
+   "workshop": null
+  }
+ ]
+}

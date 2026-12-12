@@ -1,0 +1,118 @@
+{
+ "app_id": 435150,
+ "note": "Pinned Workshop items (public repo: MIT-licensed only). Every file is SHA-256 checked after download; any difference fails the build. license.file must exist in the repo and in the pack.",
+ "items": [
+  {
+   "id": "1499447796",
+   "title": "LeaderLib - Definitive Edition",
+   "groups": [
+    "_dependencies"
+   ],
+   "files": {
+    "LeaderLib_543d653f-446c-43d8-8916-54670ce24dd9_7e737d2f-31d2-4751-963f-be6ccc59cd0c.pak": "5a33e31395c8d5c8332979d27ac1614fbef1618ebd2de36e688093eed286fdd2"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/LeaderLib_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/LeaderLib",
+    "copyright": "Copyright (c) 2018 LaughingLeader"
+   }
+  },
+  {
+   "id": "1499450313",
+   "title": "Bartering Tweaks",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "BarteringTweaks_27db95b3-6850-48c5-baec-3a1f2df9a825.pak": "281b79b303f15edf07c477dcadaaf72ac99e9ad09ab12298ce65836de535833e"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/BarteringTweaks_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/BarteringTweaks",
+    "copyright": "Copyright (c) 2018 LaughingLeader"
+   }
+  },
+  {
+   "id": "1502424642",
+   "title": "Summoning Tweaks",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "SummoningTweaks_9fd43c0f-96de-4343-ba47-6f491aef2819.pak": "4d63ac31357869c64f04f1a60132335ab46e3a6f0c2dc9cfd8c4456ca476cb02"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/SummoningTweaks_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/SummoningTweaks",
+    "copyright": "Copyright (c) 2018 LaughingLeader"
+   }
+  },
+  {
+   "id": "1503849808",
+   "title": "Party Size Evolved",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "PartySizeEvolved_01888044-40fa-4250-8934-add840ac23b7.pak": "8f7909f0d88bd3eaa35b12b162b552718c2e7d2597bb0ed44f9ce25bddc4fe1b"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/PartySizeEvolved_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/PartySizeEvolved",
+    "copyright": "Copyright (c) 2018 LaughingLeader"
+   }
+  },
+  {
+   "id": "1542296201",
+   "title": "Full Loot",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "FullLoot_d4ae0c69-d7c6-4068-af28-2613e50d7e5e.pak": "7e600bfdb03653334a864edafd5ec7b7a2d93da3959ad98095434c82476c6476"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/FullLoot_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/FullLoot",
+    "copyright": "Copyright (c) 2018 LaughingLeader"
+   }
+  },
+  {
+   "id": "2972918315",
+   "title": "Party AI Control",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "PartyAIControl_47c9f413-b24e-451e-b40f-052ca037f890.pak": "bd6ee690a88c60cfa85c396370c85ba14fde31fd6d2573f09c21a5b8372d2db8"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/PartyAIControl_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/PartyAIControl",
+    "copyright": "Copyright (c) 2022 LaughingLeader"
+   }
+  },
+  {
+   "id": "1966757974",
+   "title": "Lady Vengeance Storage Chest Fixer",
+   "groups": [
+    "QoL"
+   ],
+   "files": {
+    "PlayerChestFixer_947ff25c-956b-400b-88aa-379e0a72411d.pak": "b2ddb709763de0f2b24746ffc2c34a6fc7cc447bfeceef48bae6cda30d5490bb"
+   },
+   "license": {
+    "spdx": "MIT",
+    "file": "LICENSES/LadyVengeanceStorageChestFixer_MIT_LaughingLeader.txt",
+    "source": "https://github.com/LaughingLeader-DOS2-Mods/LadyVengeanceStorageChestFixer",
+    "copyright": "Copyright (c) 2020 LaughingLeader"
+   }
+  }
+ ]
+}

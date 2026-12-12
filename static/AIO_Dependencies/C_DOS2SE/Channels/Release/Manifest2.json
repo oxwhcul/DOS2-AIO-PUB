@@ -1,0 +1,17 @@
+{
+ "ManifestVersion": 1,
+ "Resources": [
+  {
+   "Name": "ScriptExtender",
+   "Versions": [
+    {
+     "BuildDate": 133879907696330121,
+     "Digest": "7723bc4c1d83e4844d8463ff21e19e78a00b22dd3427790988746f7ec9c41edd",
+     "MinGameVersion": "3.6.117.0",
+     "URL": "file:///C:/DOS2SE/Channels/Release/Packages/v60.0.0.0-7723bc4c1d83e4844d8463ff21e19e78a00b22dd3427790988746f7ec9c41edd.package",
+     "Version": "60.0.0.0"
+    }
+   ]
+  }
+ ]
+}

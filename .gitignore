@@ -1,0 +1,5 @@
+_dos2/
+__pycache__/
+*.pyc
+tools/pakx/bin/
+tools/pakx/obj/

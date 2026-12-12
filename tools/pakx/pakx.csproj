@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><Nullable>disable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <!-- folder holding LSLib.dll (Packed/Tools of the pinned LSLib release); override with -p:LSLibTools=... -->
+    <LSLibTools Condition="'$(LSLibTools)'==''">../../_deps/lslib/Packed/Tools</LSLibTools>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LSLib"><HintPath>$(LSLibTools)/LSLib.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+{
+ "note": "Pinned third-party build inputs. Every download is verified against these SHA-256 values; the build fails on any difference.",
+ "steamcmd": {
+  "url": "https://steamcdn-a.akamaihd.net/client/installer/steamcmd_linux.tar.gz",
+  "sha256": "cebf0046bfd08cf45da6bc094ae47aa39ebf4155e5ede41373b579b8f1071e7c"
+ },
+ "lslib": {
+  "version": "v1.20.4",
+  "url": "https://github.com/Norbyte/lslib/releases/download/v1.20.4/ExportTool-v1.20.4.zip",
+  "sha256": "5e02368fb8acafda9b45acba37a3f3bf507fc3d65a083a159abbeab06337190e",
+  "note": "equals the digest GitHub shows for the v1.20.4 release asset"
+ },
+ "script_extender_package": {
+  "version": "60.0.0.0",
+  "url": "https://dbn4nit5dt5fw.cloudfront.net/Channels/Release/Packages/v60.0.0.0-7723bc4c1d83e4844d8463ff21e19e78a00b22dd3427790988746f7ec9c41edd.package",
+  "sha256": "7723bc4c1d83e4844d8463ff21e19e78a00b22dd3427790988746f7ec9c41edd",
+  "members": {
+   "OsiExtenderEoCApp.dll": "31d73b543edb155692a02707c6b597b4cb848180431bf88541e92ec8201a3151"
+  }
+ },
+ "script_extender_updater": {
+  "version": "updater_v5",
+  "url": "https://github.com/Norbyte/ositools/releases/download/updater_v5/ScriptExtender-Updater-v5.zip",
+  "sha256": "4fc709ff3474e28349d0696f9524fa59c203531364ff14c42b205694e365223f",
+  "members": {
+   "dxgi.dll": "a7602ea8a5b3e8a0c7e1d14179b0e32fd7dfc50da440440d0b2bed8e7f1e176b"
+  }
+ }
+}
